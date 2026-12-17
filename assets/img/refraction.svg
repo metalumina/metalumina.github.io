@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 395" width="600" height="395" fill="none">
+  <title>White light dispersing in a glass prism</title>
+  <defs>
+    <linearGradient id="edge" x2=".93" y2=".36">
+      <stop stop-color="#708f9c"/><stop offset=".18" stop-color="#f6ffff"/>
+      <stop offset=".33" stop-color="#536f89"/><stop offset=".56" stop-color="#cadff1"/>
+      <stop offset=".74" stop-color="#fdf5e5"/><stop offset=".84" stop-color="#5b7188"/><stop offset="1" stop-color="#c6f4ff"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1=".38" x2=".97" y2=".66">
+      <stop stop-color="#eefbff" stop-opacity=".91"/><stop offset=".13" stop-color="#7f9cae" stop-opacity=".51"/>
+      <stop offset=".21" stop-color="#31495b" stop-opacity=".5"/><stop offset=".41" stop-color="#0a141d" stop-opacity=".44"/>
+      <stop offset=".72" stop-color="#20313e" stop-opacity=".57"/><stop offset=".94" stop-color="#bdd7e5" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#f8fcff" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="side" x1=".22" y1=".8" x2=".8" y2=".34">
+      <stop stop-color="#0b0d14"/><stop offset=".36" stop-color="#82939a" stop-opacity=".63"/>
+      <stop offset=".47" stop-color="#f1fbff" stop-opacity=".63"/><stop offset=".53" stop-color="#7188a6" stop-opacity=".3"/>
+      <stop offset=".8" stop-color="#152331" stop-opacity=".4"/><stop offset="1" stop-color="#a2bdca" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="floor" x2=".45" y2=".85">
+      <stop stop-color="#d6f4fd"/><stop offset=".35" stop-color="#516978"/><stop offset=".47" stop-color="#ecfffe"/>
+      <stop offset=".57" stop-color="#263244"/><stop offset="1" stop-color="#819aaf"/>
+    </linearGradient>
+    <linearGradient id="spectrum" x1=".44" y1=".22" x2=".38" y2=".84">
+      <stop stop-color="#ff8583"/><stop offset=".14" stop-color="#ffc489"/>
+      <stop offset=".27" stop-color="#fff3b3"/><stop offset=".42" stop-color="#a3e6c9"/>
+      <stop offset=".59" stop-color="#84dafc"/><stop offset=".8" stop-color="#7194ff"/>
+      <stop offset="1" stop-color="#ab8aff"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="1" y2="0">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".31" stop-color="white"/>
+      <stop offset=".68" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ripples" x2=".02" y2="1">
+      <stop stop-color="#fff"/><stop offset=".55" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff"/><stop offset=".09" stop-color="#d6f2ff" stop-opacity=".92"/>
+      <stop offset=".36" stop-color="#b9e6ff" stop-opacity=".32"/><stop offset="1" stop-color="#7fafff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bloom" x="-40%" y="-70%" width="180%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+    <mask id="edges"><rect width="600" height="395" fill="url(#fade)"/></mask>
+    <mask id="mirror"><rect y="285" width="600" height="110" fill="url(#ripples)"/></mask>
+    <clipPath id="surface">
+      <path d="M65 288H540v4H65z M74 296q155 -6 446 0l-419 6z M50 306l481 -4 -8 3 -375 5z M110 315l402 -7 -6 7 -390 4z M40 322h380l-207 6H40z M54 335l470 -15v15l-475 8z M107 350l428 -13 -67 17 -380 3z M80 363h413l-350 9z M114 376h345v17H114z"/>
+    </clipPath>
+    <path id="fan" d="M349 168L618 199V284L358 187Z" fill="url(#spectrum)"/>
+    <path id="intake" d="M-15 224L211 166 208 178 -15 227Z" fill="#edfcff"/>
+    <g id="prism">
+      <!-- Far edges seen through glass -->
+      <path d="M140 285L196 258 340 67 284 47Z" fill="url(#side)" opacity=".62"/>
+      <path d="M196 258L340 67 458 258Z" fill="#567283" fill-opacity=".08" stroke="url(#edge)" opacity=".68"/>
+      <path d="M140 285L196 258H458L402 285Z" fill="url(#floor)" opacity=".89"/>
+      <path d="M150 282L216 261 327 260 393 282Z" fill="#111c2a"/>
+      <path d="M140 285L284 47 402 285Z" fill="url(#front)" stroke="url(#edge)" stroke-width="1.65" stroke-linejoin="round"/>
+      <path d="M284 47L340 67 458 258 402 285Z" fill="url(#side)" stroke="url(#edge)" stroke-width="1.3" stroke-linejoin="round"/>
+      <path d="M140 285L284 47 165 271Z" fill="url(#edge)" opacity=".36"/>
+      <path d="M401 283L286 53 385 270Z" fill="url(#edge)" opacity=".67"/>
+      <path d="M333 76L286 51 340 68 455 256Z" fill="#e5f6fd" opacity=".4"/>
+      <path d="M149 280L284 55 397 281Z M403 279L452 256 339 70 288 52" stroke="url(#edge)" stroke-width=".7" opacity=".86"/>
+      <path d="M150 279L326 276 397 281Z" fill="#eefbff" opacity=".68"/>
+      <path d="M198 258H453M143 286H403L458 258" stroke="url(#edge)" stroke-width="2"/>
+      <path d="M205 176L361 186 349 166 210 168Z" fill="url(#spectrum)" opacity=".56"/>
+      <path d="M210 171L352 175 349 168Z" fill="#fff" opacity=".75"/>
+      <path d="M209 171L358 185 353 174 210 169Z" fill="url(#edge)" filter="url(#bloom)" opacity=".86"/>
+      <path d="M215 170L288 57 222 173Z M211 172L150 280 201 190Z" fill="white" opacity=".42"/>
+    </g>
+    <g id="star">
+      <circle r="51" fill="url(#glow)"/>
+      <path d="M-40 0L-3 -1 0 -18 1 -1 40 0 1 1 0 18 -2 1Z" fill="white" opacity=".94"/>
+      <circle r="3" fill="white"/>
+    </g>
+  </defs>
+  <ellipse cx="294" cy="289" rx="273" ry="30" fill="url(#glow)" opacity=".31"/>
+  <ellipse cx="301" cy="155" rx="198" ry="150" fill="url(#glow)" opacity=".085"/>
+  <use href="#prism"/>
+  <g mask="url(#edges)">
+    <use href="#intake" filter="url(#bloom)" opacity=".84"/>
+    <use href="#intake" opacity=".78"/>
+    <path d="M0 222L210 171" stroke="#fff" stroke-width="1.4"/>
+    <use href="#fan" filter="url(#bloom)" opacity=".65"/>
+    <use href="#fan" opacity=".66"/>
+    <path d="M350 168L600 197M352 171L600 210M352 172L600 212M353 174L600 230M355 180L600 252M357 185L600 276" stroke="url(#spectrum)" stroke-width="1.2" opacity=".91"/>
+    <path d="M348 167L599 229 352 173Z" fill="#fff" opacity=".24"/>
+    <path d="M0 287L592 286M38 299L470 295M130 326L561 316M314 341L424 339" stroke="url(#edge)" opacity=".52"/>
+    <g mask="url(#mirror)" opacity=".51">
+      <g clip-path="url(#surface)">
+        <use href="#prism" transform="translate(0 525) scale(1 -.84)"/>
+        <use href="#fan" transform="translate(-28 519) scale(1 -.9)" opacity=".76"/>
+        <path d="M124 290L188 385 135 289 50 395Z" fill="url(#edge)"/>
+      </g>
+    </g>
+  </g>
+  <use href="#star" transform="translate(209 171) rotate(-14) scale(.94)"/>
+  <use href="#star" transform="translate(353 175) rotate(13) scale(.98)"/>
+  <use href="#star" transform="translate(284 47) scale(.33)"/>
+  <use href="#star" transform="translate(401 285) scale(1 .47)"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="pewter" x1="0" y1=".1" x2="1" y2=".15">
+      <stop stop-color="#405569"/><stop offset=".09" stop-color="#edf7ff"/><stop offset=".19" stop-color="#6d879f"/>
+      <stop offset=".29" stop-color="#33414e"/><stop offset=".43" stop-color="#f4f8ff"/><stop offset=".48" stop-color="#92a9c0"/>
+      <stop offset=".63" stop-color="#253c52"/><stop offset=".75" stop-color="#d4ebff"/><stop offset=".86" stop-color="#ffffff"/>
+      <stop offset=".94" stop-color="#9fadc9"/><stop offset="1" stop-color="#365873"/>
+    </linearGradient>
+    <linearGradient id="film" x1=".4" y1="1" x2=".56" y2="0">
+      <stop stop-color="#aacbe4" stop-opacity="0"/><stop offset=".46" stop-color="#d8f4ff" stop-opacity=".16"/>
+      <stop offset=".6" stop-color="#dcedff" stop-opacity=".72"/><stop offset=".62" stop-color="#99b7d4" stop-opacity=".12"/>
+      <stop offset=".83" stop-color="#e2e7e9" stop-opacity=".64"/><stop offset="1" stop-color="#d1e6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="iridescence">
+      <stop stop-color="#ffd9b6"/><stop offset=".19" stop-color="#d3c4fa"/><stop offset=".31" stop-color="#b9edf9"/>
+      <stop offset=".71" stop-color="#74c0ed"/><stop offset=".84" stop-color="#dcc5fa"/><stop offset="1" stop-color="#faebce"/>
+    </linearGradient>
+    <path id="strand" d="M-26 401C314 -36 451 241 805 344S1324 487 1640 41"/>
+  </defs>
+  <path d="M-26 401C314 -36 451 241 805 344S1324 487 1640 41C1222 631 850 393 611 309S231 91 -26 401Z" fill="url(#pewter)"/>
+  <path d="M-20 320C424 -181 925 889 1640 50C1197 705 761 355 410 224S120 256 -20 469Z" fill="url(#film)" opacity=".78"/>
+  <path d="M-20 409C219 72 412 224 702 316S1280 498 1610 66C1298 478 1022 440 666 309S223 122 -20 409Z" fill="url(#iridescence)"/>
+  <path d="M-24 267C156 112 279 114 524 223S1139 669 1639 118C1231 594 866 380 544 241S186 116 -24 267Z" fill="url(#pewter)" opacity=".5"/>
+  <g stroke="url(#pewter)">
+    <use href="#strand" stroke-width="2.8"/><use href="#strand" transform="translate(-2 6)"/>
+    <use href="#strand" transform="translate(-9 15)" opacity=".49"/>
+    <use href="#strand" transform="translate(11 -17)" opacity=".84"/>
+    <use href="#strand" transform="translate(26 -25)" opacity=".32"/>
+    <path d="M-30 360C339 -42 551 384 990 392S1452 249 1634 142" stroke-width="2.4"/>
+    <path d="M-20 316C371 -102 851 924 1630 38M-42 261C353 -83 962 918 1621 96"/>
+  </g>
+</svg>

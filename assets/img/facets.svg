@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" fill="none" preserveAspectRatio="xMidYMid slice">
+  <title>Refracted light through cut glass</title>
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#9edfff" stop-opacity="0"/><stop offset=".23" stop-color="#e2fdff"/>
+      <stop offset=".35" stop-color="#a9baff" stop-opacity=".18"/><stop offset=".61" stop-color="#daecff" stop-opacity=".2"/>
+      <stop offset=".82" stop-color="#fff6e7"/><stop offset="1" stop-color="#aee1ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="slab" x1=".36" y1="0" x2=".65" y2=".15">
+      <stop stop-color="#698cae" stop-opacity="0"/><stop offset=".76" stop-color="#7495be" stop-opacity=".2"/>
+      <stop offset=".92" stop-color="#aac5d9" stop-opacity=".47"/><stop offset="1" stop-color="#dff5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="split" x1="0" y1=".54" x2=".04" y2=".75">
+      <stop stop-color="#ceeaff" stop-opacity="0"/><stop offset=".28" stop-color="#a7c4ff"/>
+      <stop offset=".46" stop-color="#a0e9ff"/><stop offset=".52" stop-color="#faffff"/>
+      <stop offset=".64" stop-color="#ffcc9b"/><stop offset=".81" stop-color="#d19aac" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#acb7ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop stop-color="#ecfbff"/><stop offset=".1" stop-color="#e0faff" stop-opacity=".7"/>
+      <stop offset=".43" stop-color="#779cc4" stop-opacity=".17"/><stop offset="1" stop-color="#6187bc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+  <path d="M-130 702L479 -59 749 -145 191 792Z" fill="url(#slab)" opacity=".58"/>
+  <path d="M-46 645L382 0H471L-46 669Z" fill="url(#edge)" opacity=".28"/>
+  <path d="M-10 610L410 0M-25 686L443 -35M-20 714L523 -96" stroke="url(#edge)" opacity=".62"/>
+  <path d="M-290 728L765 360 324 584Z" fill="url(#split)" opacity=".84" filter="url(#soft)"/>
+  <path d="M-200 725L765 360 170 625Z" fill="url(#edge)" opacity=".5"/>
+  <path d="M1251 -174L1718 442 1585 135Z" fill="url(#slab)" opacity=".6"/>
+  <path d="M1292 -100L1683 398 1496 82Z" fill="url(#edge)" opacity=".32"/>
+  <path d="M1330 0L1644 361M1279 -82L1670 329" stroke="url(#edge)" stroke-width="1.4"/>
+  <path d="M1677 210L924 493 1631 292Z" fill="url(#split)" filter="url(#soft)" opacity=".54"/>
+  <path d="M1092 837L1680 52 1606 317 1286 735Z" fill="url(#slab)" opacity=".41"/>
+  <path d="M1671 86L1032 821M1557 287L1242 816" stroke="url(#edge)" opacity=".42"/>
+  <ellipse cx="95" cy="618" rx="381" ry="73" fill="url(#mist)" transform="rotate(-20 95 618)"/>
+  <ellipse cx="1518" cy="228" rx="260" ry="77" fill="url(#mist)" transform="rotate(-17 1518 228)"/>
+</svg>
